@@ -7,4 +7,4 @@ This is made for Video Editors by a Video Editor.
 - Fast download, no limits like other youtube downloaders.
 - Made by a Video Editor.
 
-Download from releases.
+[View Latest Release]([https://github.com/montasirkamrul/SimpleYouTubeDownloader/releases])
