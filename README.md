@@ -6,3 +6,5 @@ This is made for Video Editors by a Video Editor.
 - Open the video in your folder for fast drag and drop to video editor.
 - Fast download, no limits like other youtube downloaders.
 - Made by a Video Editor.
+
+Download from releases.
