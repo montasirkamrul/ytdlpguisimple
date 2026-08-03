@@ -13,3 +13,5 @@ Features:
 - Open the video in your folder for fast drag and drop to video editor.
 - Fast download, no limits like other youtube downloaders.
 - Made by a Video Editor.
+
+<img width="1025" height="700" alt="image" src="https://github.com/user-attachments/assets/ba014a24-0d13-415f-9134-3d4d2054b3b0" />
