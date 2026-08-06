@@ -769,12 +769,21 @@ def minimize_app():
     else:
         root.iconify()
 
+def close_app():
+    pid = os.getpid()
+    try:
+        subprocess.run(f"taskkill /F /T /PID {pid}", shell=True, creationflags=0x08000000)
+    except:
+        pass
+    root.destroy()
+    sys.exit(0)
+
 # Custom Title Bar
 title_bar = tk.Frame(root, bg=TITLE_BG, height=32); title_bar.pack(fill=tk.X, side=tk.TOP)
 title_bar.pack_propagate(False)
 title_label = tk.Label(title_bar, text="SimpleYouTubeDownloader", bg=TITLE_BG, fg=MUTED, font=FONT_TITLE)
 title_label.pack(side=tk.LEFT, padx=12)
-FlatButton(title_bar, bg=TITLE_BG, hover_bg=ERROR, fg=FG, text="✕", command=root.destroy, width=4).pack(side=tk.RIGHT, fill=tk.Y)
+FlatButton(title_bar, bg=TITLE_BG, hover_bg=ERROR, fg=FG, text="✕", command=close_app, width=4).pack(side=tk.RIGHT, fill=tk.Y)
 FlatButton(title_bar, bg=TITLE_BG, hover_bg=BTN_HOV, fg=FG, text="⛶", command=toggle_fullscreen, width=4).pack(side=tk.RIGHT, fill=tk.Y)
 FlatButton(title_bar, bg=TITLE_BG, hover_bg=BTN_HOV, fg=FG, text="—", command=minimize_app, width=4).pack(side=tk.RIGHT, fill=tk.Y)
 FlatButton(title_bar, bg=TITLE_BG, hover_bg=BTN_HOV, fg=ACCENT, text="❤️Support Developer", font=FONT, command=lambda: webbrowser.open("https://www.paypal.com/paypalme/caveedits"), padx=10).pack(side=tk.RIGHT, fill=tk.Y)
