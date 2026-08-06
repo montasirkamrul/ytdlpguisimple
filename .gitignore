@@ -33,3 +33,8 @@ desktop.ini
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+# Build and binary artifacts
+bin/
+installer_output/
+*.exe
