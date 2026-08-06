@@ -25,6 +25,8 @@ def _get_bundled_ffmpeg_dir():
     return None
 
 FFMPEG_DIR = _get_bundled_ffmpeg_dir()
+if FFMPEG_DIR:
+    os.environ["PATH"] = FFMPEG_DIR + os.pathsep + os.environ.get("PATH", "")
 
 try:
     from PIL import Image, ImageTk
